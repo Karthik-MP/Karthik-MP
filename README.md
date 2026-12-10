@@ -18,7 +18,7 @@
 I'm a full-stack engineer who builds AI products end to end: the agent, the API behind it, and the interface people actually use.
 
 - 🎓 **MS in Computer Science (AI)**, SUNY Binghamton, graduated May 2026
-- 💼 **~3 years** shipping production software at **Virtusa**, **Digiphins** and **Bytecrafts**
+- 💼 **3+ years** shipping production software at **JPMorgan Chase & Co.**, **Bytecrafts**, **Digiphins** and **Virtusa**
 - 🚀 Currently building **[Career Pipeline](https://careers.karthikmp.com)**, a job-search automation platform
 - 📦 Maintainer of **[langgraph-ui-components](https://www.npmjs.com/package/langgraph-ui-components)**, an open-source React library for LangGraph chat UIs
 - 🎯 Open to **Full-Stack, AI Engineer and Forward Deployed Engineer** roles
@@ -29,11 +29,12 @@ I'm a full-stack engineer who builds AI products end to end: the agent, the API 
 ```ts
 const karthik = {
   role: "Full-Stack & AI Engineer",
+  currently: "Software Engineer @ JPMorgan Chase & Co.",
   education: "MS CS (AI) @ SUNY Binghamton, 2026",
   shipping: ["Career Pipeline", "langgraph-ui-components"],
-  daily: ["React", "TypeScript", "LangGraph", "FastAPI", "Python"],
+  daily: ["Java", "Spring Boot", "Kafka", "Python", "React", "TypeScript", "LangGraph", "FastAPI"],
   likes: ["agents with real UIs", "turning messy workflows into products"],
-  askMeAbout: ["LangGraph", "SSO / OAuth 2.0 / OIDC", "RAG", "Spring Boot"],
+  askMeAbout: ["LangGraph", "SSO / OAuth 2.0 / OIDC", "RAG", "Spring Boot", "Apache Kafka"],
   openTo: ["Full-Stack", "AI Engineer", "Forward Deployed Engineer"],
 };
 ```
@@ -104,6 +105,9 @@ Open-source React component library that connects a chat UI to a LangGraph agent
 ---
 
 ## 💼 Experience
+
+**JPMorgan Chase & Co.** · Software Engineer · *Feb 2026 – Present*
+Java + Spring Boot payment-validation and fraud-monitoring microservices (**50K+ daily requests** across 5 services, 99.9% availability) and 8+ REST APIs (latency **210ms → 165ms**); Apache Kafka streaming (5+ topics, up to 250 msg/sec with zero lag, 24% faster processing), Python audit/validation pipelines (100K+ daily records, reconciliation **15h → 9h/wk**), and JUnit/PyTest automation (**64% → 84%** coverage, 18% fewer defects).
 
 **Bytecrafts** · Software Engineer (part-time) · *Aug 2025 – May 2026*
 Built an agent-driven 3D model generation product (React + LangGraph) and SSO across apps with Logto.
